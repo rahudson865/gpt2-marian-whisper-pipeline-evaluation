@@ -1,0 +1,72 @@
+{
+  "source": "Archived course notebook outputs (Aug 2026)",
+  "models": {
+    "generation": "gpt2-medium",
+    "translation": "Helsinki-NLP/opus-mt-{source}-{target}",
+    "speech_synthesis": "gTTS",
+    "transcription": "Whisper base"
+  },
+  "tokenizer_example": {
+    "text": "Hello world",
+    "input_ids": [
+      15496,
+      995
+    ],
+    "attention_mask": [
+      1,
+      1
+    ]
+  },
+  "generation_samples": [
+    {
+      "id": "continuation_1",
+      "temperature": 0.8,
+      "prompt": "The black cat ran up the marble stairs of the palace.",
+      "continuation": "It walked around the room like a cat. It looked at the white curtains, and looked at the black cat, and then at the maidservant, and then at the maidservant who was holding her dog. It had been a long time for the black cat to make its move. It walked along the marble staircase until it reached the black cat, who was standing by the window.\n\n[Liu Xin, come back"
+    },
+    {
+      "id": "continuation_2",
+      "temperature": 0.8,
+      "prompt": "The black cat ran up the marble stairs of the palace.",
+      "continuation": "It was now early morning. He climbed to the roof of the palace and looked out over the city. He could see the dark sky above and saw the clouds. He started walking down the steps, but the black cat ran after him. The black cat ran so far that he reached the upper floor, and they took opposite directions along the steps until the black cat passed through the palace.\n\nKong:\n\nWe have a"
+    },
+    {
+      "id": "continuation_3",
+      "temperature": 0.8,
+      "prompt": "The black cat ran up the marble stairs of the palace.",
+      "continuation": "To him, the room looked like a temple.\n\nOne could say that it was the palace in which the black cat was born, but he knew that it was not the palace he had spent his whole life in.\n\n\"It's a pity,\" he thought. He had spent eight years of his life in a dream, but at that moment he was here again.\n\nAfter that moment of a dream, he did"
+    }
+  ],
+  "round_trips": [
+    {
+      "language": "fr",
+      "source": "You are barking up the wrong tree",
+      "translation": "Tu aboies le mauvais arbre.",
+      "back_translation": "You bark the wrong tree."
+    },
+    {
+      "language": "de",
+      "source": "You are barking up the wrong tree",
+      "translation": "Du bellst den falschen Baum hoch",
+      "back_translation": "You're barking up the wrong tree"
+    },
+    {
+      "language": "es",
+      "source": "You are barking up the wrong tree",
+      "translation": "Estás ladrando el árbol equivocado.",
+      "back_translation": "You're barking the wrong tree."
+    }
+  ],
+  "speech_control": {
+    "source": "This is an example of text to speech in Google Colab.",
+    "transcription": "This is an example of text to speech in Google Colab."
+  },
+  "end_to_end": {
+    "prompt": "The history of the printing press begins",
+    "generated_text": "The history of the printing press begins with two brothers, who came to Boston from the French colonies. Joseph and Thomas Bell, who would become known as the \"printing press boys,\" soon discovered that the machines made of metal and paper could be used to make books. Since the paper was a scarce",
+    "transcription": "The history of printing begins with two brothers, who came to Boston from the French colonies, Joseph and Thomas Bell, who would be known as the printing wires, quickly discovered that metal and paper machines could be used to make books.",
+    "intermediate_translation_texts_available": false,
+    "factual_status": "Unverified model-generated prose, not a history source."
+  },
+  "temperature_note": "Only 0.8 samples were printed; 0.3 and 1.2 outputs were not preserved in the logs."
+}

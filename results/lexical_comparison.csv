@@ -1,0 +1,6 @@
+experiment,label,reference_words,output_words,substitutions,deletions,insertions,edit_distance,normalized_word_edit_rate
+translation_round_trip,FR,7,5,1,2,0,3,0.42857142857142855
+translation_round_trip,DE,7,7,0,0,0,0,0.0
+translation_round_trip,ES,7,6,0,1,0,1,0.14285714285714285
+speech_control,Speech control,11,11,0,0,0,0,0.0
+full_pipeline,Full pipeline,53,41,3,13,1,17,0.32075471698113206

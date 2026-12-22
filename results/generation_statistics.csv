@@ -1,0 +1,4 @@
+id,temperature,word_count,unique_words,type_token_ratio,repeated_bigram_occurrences,repeated_bigram_rate
+continuation_1,0.8,71,42,0.5915492957746479,13,0.18571428571428572
+continuation_2,0.8,75,52,0.6933333333333334,7,0.0945945945945946
+continuation_3,0.8,71,42,0.5915492957746479,8,0.11428571428571428

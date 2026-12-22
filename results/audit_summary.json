@@ -1,0 +1,89 @@
+{
+  "source": "Archived course notebook outputs (Aug 2026)",
+  "comparisons": [
+    {
+      "experiment": "translation_round_trip",
+      "label": "FR",
+      "reference_words": 7,
+      "output_words": 5,
+      "substitutions": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "edit_distance": 3,
+      "normalized_word_edit_rate": 0.42857142857142855
+    },
+    {
+      "experiment": "translation_round_trip",
+      "label": "DE",
+      "reference_words": 7,
+      "output_words": 7,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "edit_distance": 0,
+      "normalized_word_edit_rate": 0.0
+    },
+    {
+      "experiment": "translation_round_trip",
+      "label": "ES",
+      "reference_words": 7,
+      "output_words": 6,
+      "substitutions": 0,
+      "deletions": 1,
+      "insertions": 0,
+      "edit_distance": 1,
+      "normalized_word_edit_rate": 0.14285714285714285
+    },
+    {
+      "experiment": "speech_control",
+      "label": "Speech control",
+      "reference_words": 11,
+      "output_words": 11,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "edit_distance": 0,
+      "normalized_word_edit_rate": 0.0
+    },
+    {
+      "experiment": "full_pipeline",
+      "label": "Full pipeline",
+      "reference_words": 53,
+      "output_words": 41,
+      "substitutions": 3,
+      "deletions": 13,
+      "insertions": 1,
+      "edit_distance": 17,
+      "normalized_word_edit_rate": 0.32075471698113206
+    }
+  ],
+  "generation_stats": [
+    {
+      "id": "continuation_1",
+      "temperature": 0.8,
+      "word_count": 71,
+      "unique_words": 42,
+      "type_token_ratio": 0.5915492957746479,
+      "repeated_bigram_occurrences": 13,
+      "repeated_bigram_rate": 0.18571428571428572
+    },
+    {
+      "id": "continuation_2",
+      "temperature": 0.8,
+      "word_count": 75,
+      "unique_words": 52,
+      "type_token_ratio": 0.6933333333333334,
+      "repeated_bigram_occurrences": 7,
+      "repeated_bigram_rate": 0.0945945945945946
+    },
+    {
+      "id": "continuation_3",
+      "temperature": 0.8,
+      "word_count": 71,
+      "unique_words": 42,
+      "type_token_ratio": 0.5915492957746479,
+      "repeated_bigram_occurrences": 8,
+      "repeated_bigram_rate": 0.11428571428571428
+    }
+  ]
+}
